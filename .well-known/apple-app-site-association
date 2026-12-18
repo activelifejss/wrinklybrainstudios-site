@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6SWQGS78DF.app.bitrig.joshuasoule.notesdecoded"],
+        "components": [
+          { "/": "/notesdecoded/d/*", "comment": "A NotesDecoded document" }
+        ]
+      }
+    ]
+  }
+}
